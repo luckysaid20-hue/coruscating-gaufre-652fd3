@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Lucky Zabibu</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <div class="main">
+        <!-- Floating Navigation Header -->
+        <div class="navbar">
+            <div class="icon">
+                <h2 class="logo">LUCKY ZABIBU</h2>
+            </div>
+            <div class="menu">
+                <ul>
+                    <li><a href="#home">HOME</a></li>
+                    <li><a href="#about-me">ABOUT ME</a></li>
+                    <li><a href="#experience">EXPERIENCE</a></li>
+                    <li><a href="#skills">SKILLS</a></li>
+                    <li><a href="#education">EDUCATION</a></li>
+                    <li><a href="#contacts">CONTACTS</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="content" id="home">
+            <div class="hero">
+                <div class="hero-text">
+                    <h1>Hi i'm <br><span>Lucky Zabibu</span></h1>
+                    <p class="hero-intro">
+                        <strong>An Enrolled Nurse / Mental health advocate / Trainer / Data entrant / junior web developer</strong>.<br>
+                        I am passionate about making a positive social impact in preventive and rehabilitative health and community well-being.<br>
+                        I design patient care plans and provide excellent patient care and support.<br>
+                        I am willing to adapt and learn in a dynamic work environment with a positive attitude towards work and social impact.<br>
+                        I am able to deliver under pressure with the ability to keep a cool head in unprecedented situations.
+                    </p>
+                    
+                    <div class="profile-wrap">
+                        <img src="242586.jpg" class="hero-img" alt="Lucky Zabibu">
+                    </div>
+
+                    <!-- Sections with IDs matching Navbar Anchor links -->
+                    <h2 id="about-me">ABOUT ME</h2>
+                    <p>
+                        I am a highly trained, kind, result-oriented, and sensitive nurse with a deeper understanding of human-social psychology.<br>
+                        As an Enrolled Nurse and Field data collector, I collect data that saves lives and document health crises in Yumbe district.<br>
+                        I have trained a couple of communities on digital systems. I bridge clinics, community, and code.
+                    </p>
+
+                    <h3 id="experience">EXPERIENCE</h3>
+                    <div class="exp-item">
+                        <p><strong>Registration Officer (Supervisor Role)</strong><br>
+                        Worked as subcounty supervisor for NIRA registration project for the mass enrollment, renewal, and registration.</p>
+                    </div>
+                    
+                    <div class="exp-item">
+                        <p><strong>Trainer</strong> with government organizations like:<br>
+                        Electoral Commission training over 100+ voters on biometric systems (BVVK) for 2025/2026 general elections.<br>
+                        Am also a mental health trainer with various organizations such as Mental Space Foundation and Heart to Heart UG advocating for mental health.</p>
+                    </div>
+
+                    <div class="exp-item">
+                        <p><strong>Data Entrant / Registration Officer and Data Collector</strong><br>
+                        With both governmental and non-governmental organizations like FETCHA Community Hope UG, NIRA, UBOS, etc.<br>
+                        Collecting household data, biometric data, etc., for over 309+ respondents using tools like KoboToolbox, interviews, biometric machines, groups, automated systems, SurveyCTO, etc.</p>
+                    </div>
+
+                    <div class="exp-item">
+                        <p><strong>Secretary</strong> with Sadeem Al-kuwait JV DOTT services during the construction and rehabilitation of Yumbe Regional Referral Hospital.</p>
+                    </div>
+
+                    <div class="exp-item">
+                        <p>Professionally,<br>
+                        I have worked as a <strong>volunteer Nurse</strong> with hospitals like Midigo Health Center IV and Yumbe Regional Referral Hospital in various wards like NICU, pediatric wards, Nutrition Ward, Emergency units, and ART clinics with hands-on experience, thus a great deal of knowledge and excellent patient care.</p>
+                    </div>
+                    
+                    <!-- Integrated Grid Container for Skills and Education -->
+                    <div class="grid-container">
+                        <div class="skills-edu">
+                            <h4 id="skills">SKILLS</h4>
+                            <ul>
+                                <li>Public speaking skills</li>
+                                <li>Good computer skills</li>
+                                <li>Excellent interpersonal skills</li>
+                                <li>Problem solving using Human Centered Design</li>
+                                <li>Ability to pay attention to details</li>
+                                <li>Team player</li>
+                                <li>Good communication skills</li>
+                            </ul>
+                        </div>
+                       
+                        <div class="skills-edu"> 
+                            <h5 id="education">EDUCATION</h5>
+                            <ul>
+                                <li>Foundations of software development 10x program with Refactory - May 2026 to date</li>
+                                <li>Certificate in nursing and midwifery from Kagando School of Nursing and Midwifery, Kasese - 2021 to 2024</li>
+                                <li>HIV and TB comprehensive roll out with IDI - 2025</li>
+                                <li>Mental Health Training program with Mental Health Foundation - 2024</li>
+                                <li>Leadership training with Girls for Girls (G4G) project UG - 2022 to 2023</li>
+                                <li>Certificate in accounting and book keeping with the YIELD institute - 2021</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div id="contacts">
+                        <h6>CONTACTS</h6>
+                        <p>
+                            Daytime contact No: 0765284745 <br>
+                            Whatsapp tel: 0754641432<br>
+                            Email: luckysaid20@gmail.com
+                        </p>
+                        <button class="cn"><a href="mailto:luckysaid20@gmail.com">HIRE ME</a></button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+     <script>
+        const words = [" Lucky Zabibu", " a Nurse", " a Developer", " an Advocate"];
+        let wordIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+        const typingElement = document.getElementById("typing");
+
+        function type() {
+            const currentWord = words[wordIndex];
+            if (isDeleting) {
+                typingElement.textContent = currentWord.substring(0, charIndex - 1);
+                charIndex--;
+            } else {
+                typingElement.textContent = currentWord.substring(0, charIndex + 1);
+                charIndex++;
+            }
+
+            let typeSpeed = isDeleting ? 50 : 150;
+
+            if (!isDeleting && charIndex === currentWord.length) {
+                typeSpeed = 1200; // Pause at the end of word
+                isDeleting = true;
+            } else if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                wordIndex = (wordIndex + 1) % words.length;
+                typeSpeed = 400; // Pause before starting next word
+            }
+
+            setTimeout(type, typeSpeed);
+        }
+
+        document.addEventListener("DOMContentLoaded", function() {
+            type();
+        });
+    </script>
+</body>
+
+</html>
